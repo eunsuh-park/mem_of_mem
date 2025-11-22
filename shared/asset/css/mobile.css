@@ -126,6 +126,11 @@ main {
     padding: 16px;
 }
 
+.year-header {
+    gap:16px;
+    padding: 16px;
+}
+
 .main-shelf-stage-title {
     font-size: 40px;
     font-weight: 600;

@@ -98,6 +98,13 @@ main {
     box-sizing: border-box;
 }
 
+.year-header {
+    gap:16px;
+    padding: 16px;
+    width: auto;
+    box-sizing: border-box;
+}
+
 .main-shelf-stage-content {
     width: 100% !important;
     padding: 24px 24px 24px 24px !important;
