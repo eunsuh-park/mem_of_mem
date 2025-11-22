@@ -3,6 +3,10 @@
 @import url("shared/asset/css/desktop.css") screen and (min-width: 1024px);
 @import url("shared/asset/css/tablet.css") screen and (min-width: 690px) and (max-width: 1023px);
 @import url("shared/asset/css/mobile.css") screen and (max-width: 689px);
+@import url("pages/main.css");
+@import url("pages/about.css");
+@import url("pages/year.css");
+@import url("pages/detail.css");
 /* Cafe24 폰트는 @font-face로 로드 */
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css");
 /* font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif; */
