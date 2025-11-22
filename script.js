@@ -4,7 +4,7 @@ let noteInfoData = [];
 // JSON 데이터 로드
 async function loadNoteInfo() {
     try {
-        const response = await fetch('data/note_data.json');
+        const response = await fetch('shared/asset/data/note_data.json');
         const data = await response.json();
         noteInfoData = data.notes;
         // notesData와 병합
@@ -24,167 +24,167 @@ const notesData = [
     {
         id: 1,
         title: "노트 01",
-        coverImage: "images/note_cover/note_01.png",
-        backImage: "images/note_back/note_01_back.png",
+        coverImage: "entities/images/note_cover/note_01.png",
+        backImage: "entities/images/note_back/note_01_back.png",
         pages: []
     },
     {
         id: 2,
         title: "노트 02",
-        coverImage: "images/note_cover/note_02.png",
-        backImage: "images/note_back/note_02_back.png",
+        coverImage: "entities/images/note_cover/note_02.png",
+        backImage: "entities/images/note_back/note_02_back.png",
         pages: []
     },
     {
         id: 3,
         title: "노트 03",
-        coverImage: "images/note_cover/note_03.png",
-        backImage: "images/note_back/note_03_back.png",
+        coverImage: "entities/images/note_cover/note_03.png",
+        backImage: "entities/images/note_back/note_03_back.png",
         pages: [
-            "images/note_contents/03/2013/",
-            "images/note_contents/03/2014/",
-            "images/note_contents/03/2015/",
-            "images/note_contents/03/2016/"
+            "entities/images/note_contents/03/2013/",
+            "entities/images/note_contents/03/2014/",
+            "entities/images/note_contents/03/2015/",
+            "entities/images/note_contents/03/2016/"
         ]
     },
     {
         id: 4,
         title: "노트 04",
-        coverImage: "images/note_cover/note_04.png",
-        backImage: "images/note_back/note_04_back.png",
+        coverImage: "entities/images/note_cover/note_04.png",
+        backImage: "entities/images/note_back/note_04_back.png",
         pages: []
     },
     {
         id: 5,
         title: "노트 05",
-        coverImage: "images/note_cover/note_05.png",
-        backImage: "images/note_back/note_05_back.png",
+        coverImage: "entities/images/note_cover/note_05.png",
+        backImage: "entities/images/note_back/note_05_back.png",
         pages: []
     },
     {
         id: 6,
         title: "노트 06",
-        coverImage: "images/note_cover/note_06.png",
-        backImage: "images/note_back/note_06_back.png",
+        coverImage: "entities/images/note_cover/note_06.png",
+        backImage: "entities/images/note_back/note_06_back.png",
         pages: []
     },
     {
         id: 7,
         title: "노트 07",
-        coverImage: "images/note_cover/note_07.png",
-        backImage: "images/note_back/note_07_back.png",
+        coverImage: "entities/images/note_cover/note_07.png",
+        backImage: "entities/images/note_back/note_07_back.png",
         pages: []
     },
     {
         id: 8,
         title: "노트 08",
-        coverImage: "images/note_cover/note_08.png",
-        backImage: "images/note_back/note_08_back.png",
+        coverImage: "entities/images/note_cover/note_08.png",
+        backImage: "entities/images/note_back/note_08_back.png",
         pages: []
     },
     {
         id: 9,
         title: "노트 09",
-        coverImage: "images/note_cover/note_09.png",
-        backImage: "images/note_back/note_09_back.png",
+        coverImage: "entities/images/note_cover/note_09.png",
+        backImage: "entities/images/note_back/note_09_back.png",
         pages: []
     },
     {
         id: 10,
         title: "노트 10",
-        coverImage: "images/note_cover/note_10.png",
-        backImage: "images/note_back/note_10_back.png",
+        coverImage: "entities/images/note_cover/note_10.png",
+        backImage: "entities/images/note_back/note_10_back.png",
         pages: []
     },
     {
         id: 11,
         title: "노트 11",
-        coverImage: "images/note_cover/note_11.png",
-        backImage: "images/note_back/note_11_back.png",
+        coverImage: "entities/images/note_cover/note_11.png",
+        backImage: "entities/images/note_back/note_11_back.png",
         pages: []
     },
     {
         id: 12,
         title: "노트 12",
-        coverImage: "images/note_cover/note_12.png",
-        backImage: "images/note_back/note_12_back.png",
+        coverImage: "entities/images/note_cover/note_12.png",
+        backImage: "entities/images/note_back/note_12_back.png",
         pages: []
     },
     {
         id: 13,
         title: "노트 13",
-        coverImage: "images/note_cover/note_13.png",
-        backImage: "images/note_back/note_13_back.png",
+        coverImage: "entities/images/note_cover/note_13.png",
+        backImage: "entities/images/note_back/note_13_back.png",
         pages: []
     },
     {
         id: 14,
         title: "노트 14",
-        coverImage: "images/note_cover/note_14.png",
-        backImage: "images/note_back/note_14_back.png",
+        coverImage: "entities/images/note_cover/note_14.png",
+        backImage: "entities/images/note_back/note_14_back.png",
         pages: []
     },
     {
         id: 15,
         title: "노트 15",
-        coverImage: "images/note_cover/note_15.png",
-        backImage: "images/note_back/note_15_back.png",
+        coverImage: "entities/images/note_cover/note_15.png",
+        backImage: "entities/images/note_back/note_15_back.png",
         pages: []
     },
     {
         id: 16,
         title: "노트 16",
-        coverImage: "images/note_cover/note_16.png",
-        backImage: "images/note_back/note_16_back.png",
+        coverImage: "entities/images/note_cover/note_16.png",
+        backImage: "entities/images/note_back/note_16_back.png",
         pages: []
     },
     {
         id: 17,
         title: "노트 17",
-        coverImage: "images/note_cover/note_17.png",
-        backImage: "images/note_back/note_17_back.png",
+        coverImage: "entities/images/note_cover/note_17.png",
+        backImage: "entities/images/note_back/note_17_back.png",
         pages: []
     },
     {
         id: 18,
         title: "노트 18",
-        coverImage: "images/note_cover/note_18.png",
-        backImage: "images/note_back/note_18_back.png",
+        coverImage: "entities/images/note_cover/note_18.png",
+        backImage: "entities/images/note_back/note_18_back.png",
         pages: []
     },
     {
         id: 19,
         title: "노트 19",
-        coverImage: "images/note_cover/note_19.png",
-        backImage: "images/note_back/note_19_back.png",
+        coverImage: "entities/images/note_cover/note_19.png",
+        backImage: "entities/images/note_back/note_19_back.png",
         pages: []
     },
     {
         id: 20,
         title: "노트 20",
-        coverImage: "images/note_cover/note_20.png",
-        backImage: "images/note_back/note_20_back.png",
+        coverImage: "entities/images/note_cover/note_20.png",
+        backImage: "entities/images/note_back/note_20_back.png",
         pages: []
     },
     {
         id: 21,
         title: "노트 21",
-        coverImage: "images/note_cover/note_21.png",
-        backImage: "images/note_back/note_21_back.png",
+        coverImage: "entities/images/note_cover/note_21.png",
+        backImage: "entities/images/note_back/note_21_back.png",
         pages: []
     },
     {
         id: 22,
         title: "노트 22",
-        coverImage: "images/note_cover/note_22.png",
-        backImage: "images/note_back/note_22_back.png",
+        coverImage: "entities/images/note_cover/note_22.png",
+        backImage: "entities/images/note_back/note_22_back.png",
         pages: []
     },
     {
         id: 23,
         title: "노트 23",
-        coverImage: "images/note_cover/note_23.png",
-        backImage: "images/note_back/note_23_back.png",
+        coverImage: "entities/images/note_cover/note_23.png",
+        backImage: "entities/images/note_back/note_23_back.png",
         pages: []
     }
 ];
@@ -468,8 +468,8 @@ function setupNoteItemHover(hoverInfo) {
                     setTimeout(function() {
                         if (currentSrc.includes('note_cover')) {
                             const newSrc = currentSrc.replace(
-                                /note_cover\/(note_\d+)\.png/,
-                                'note_back/$1_back.png'
+                                /entities\/images\/note_cover\/(note_\d+)\.png/,
+                                'entities/images/note_back/$1_back.png'
                             );
                             img.setAttribute('src', newSrc);
                             
@@ -480,8 +480,8 @@ function setupNoteItemHover(hoverInfo) {
                                     
                                     setTimeout(function() {
                                         const originalSrc = newSrc.replace(
-                                            /note_back\/(note_\d+)_back\.png/,
-                                            'note_cover/$1.png'
+                                            /entities\/images\/note_back\/(note_\d+)_back\.png/,
+                                            'entities/images/note_cover/$1.png'
                                         );
                                         img.setAttribute('src', originalSrc);
                                     }, 300);
@@ -493,8 +493,8 @@ function setupNoteItemHover(hoverInfo) {
                             }, 1500);
                         } else if (currentSrc.includes('note_back')) {
                             const newSrc = currentSrc.replace(
-                                /note_back\/(note_\d+)_back\.png/,
-                                'note_cover/$1.png'
+                                /entities\/images\/note_back\/(note_\d+)_back\.png/,
+                                'entities/images/note_cover/$1.png'
                             );
                             img.setAttribute('src', newSrc);
                         }
@@ -547,7 +547,7 @@ function setupNoteItemHover(hoverInfo) {
                 bgDiv.style.height = img.offsetHeight + 'px';
                 
                 const signatureImg = document.createElement('img');
-                signatureImg.src = 'images/signature.svg';
+                signatureImg.src = 'shared/asset/signature.svg';
                 signatureImg.alt = 'signature';
                 
                 bgDiv.appendChild(signatureImg);
